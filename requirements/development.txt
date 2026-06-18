@@ -461,7 +461,7 @@ jeepney==0.9.0
     # via
     #   keyring
     #   secretstorage
-jinja2==3.1.6
+jinja2==3.1.7
     # via
     #   -c requirements/base-constraint.txt
     #   apache-superset-extensions-cli
